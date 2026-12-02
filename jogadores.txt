@@ -1,0 +1,7 @@
+cj,100
+murilo,101
+felipe,100
+André,101
+antonio,100
+vitin,100
+rian,100
